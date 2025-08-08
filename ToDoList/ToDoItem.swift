@@ -10,7 +10,7 @@ import SwiftData//Let us do Crud Operations
 
 
 @Model //macro
-class toDoItem {
+class ToDoItem {
     var title : String //What the task is
     var isImportant: Bool //Is the task important
     
